@@ -10,7 +10,7 @@ namespace EXdNE.Data
 
         public DataContext()
         {
-            _connectionString = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=D:\repos\EXdNE\EXdNE\BookstoreDB.mdf;Integrated Security=True";
+            _connectionString = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\BookstoreDB.mdf;Integrated Security=True";
         }
 
         public IDbConnection CreateConnection()
