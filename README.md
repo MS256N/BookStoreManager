@@ -57,7 +57,6 @@ The database schema includes support for reservations and promotions.
 - **Dapper** — lightweight object mapping and SQL queries.
 - **Microsoft SQL Server LocalDB** — database engine.
 - **Microsoft.Data.SqlClient** — SQL Server connectivity.
-- **Entity Framework Core** — included in the project dependencies.
 
 ## Project Structure
 
